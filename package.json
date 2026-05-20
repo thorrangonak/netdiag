@@ -1,0 +1,14 @@
+{
+  "name": "netdiag",
+  "private": true,
+  "version": "0.3.0",
+  "scripts": {
+    "dev": "cd ui && npm run dev",
+    "build": "cd ui && npm run build",
+    "tauri": "cargo-tauri",
+    "bump": "node scripts/bump-version.mjs",
+    "bump:minor": "node scripts/bump-version.mjs minor",
+    "bump:major": "node scripts/bump-version.mjs major",
+    "build:portable": "node scripts/build-portable.mjs"
+  }
+}
